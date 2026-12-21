@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B7285"><title>Seoul Metro Screen 서비스 이용약관 · Seoul Metro Screen</title><style>
+:root{--bg:#F4F6F8;--card:#FFFFFF;--ink:#16202E;--muted:#5B6678;--line:#D6DDE8;--accent:#0B7285}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:26px 20px 70px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.top a{color:var(--accent);text-decoration:none;font-weight:700}.top a:hover{text-decoration:underline}.sw a{margin-left:8px}
+h1{font-size:26px;letter-spacing:-.03em;line-height:1.25;margin:26px 0 4px}
+.updated{color:var(--muted);font-size:13px;margin:0 0 18px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.toc a{font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 10px;text-decoration:none}
+.toc a:hover{color:var(--accent);border-color:var(--accent)}
+section.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:12px 0}
+section.sec h2{font-size:16px;margin:0 0 8px;letter-spacing:-.02em}
+section.sec p{margin:6px 0;font-size:14px;color:var(--ink);white-space:pre-line}
+footer{margin-top:26px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line);padding-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px}
+footer a{color:var(--muted)}
+@media(max-width:600px){main{padding:18px 14px 50px}h1{font-size:22px}section.sec{padding:15px 16px}}
+</style></head><body><main><div class="top"><a href="/">← Seoul Metro Screen</a><span class="sw"><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a></span></div><h1>Seoul Metro Screen 서비스 이용약관</h1><p class="updated">시행일: 2026년 12월 22일</p><nav class="toc" aria-label="목차"><a href="#s0">1. 목적 및 서비스 내용</a><a href="#s1">2. 연결 방식과 공개성</a><a href="#s2">3. 금지 행위</a><a href="#s3">4. 서비스의 변경·중단 및 책임의 한계</a><a href="#s4">5. 약관의 변경 및 문의</a></nav><section class="sec" id="s0"><h2>1. 목적 및 서비스 내용</h2><p>본 약관은 서울 지하철 4호선 LCD 안내방송 시뮬레이터(seoulmetroscreen.opencard.uk, 이하 “서비스”)의 이용 조건과 운영자·이용자의 권리·의무 및 책임 사항을 정합니다.</p><p>서비스는 조작 화면(index)과 표시 화면(display)을 6자리 연결 코드로 연결해 출발화면·안내방송·대기화면 등을 재현하는 비공식 팬·교육·실험용 도구입니다. 서울교통공사와 제휴·후원 관계가 없습니다.</p></section><section class="sec" id="s1"><h2>2. 연결 방식과 공개성</h2><p>조작 화면과 표시 화면은 공개 MQTT(WebSocket) 중계 서버(HiveMQ, EMQX, Mosquitto 등)를 통해 연결됩니다. 같은 6자리 코드를 입력한 기기가 서로 통신합니다.</p><p>중계 서버는 공개 서버이므로 연결 코드를 아는 사람은 누구나 접속해 상태를 보거나 제어 메시지를 보낼 수 있습니다. 비밀번호·개인정보 등 민감한 정보를 서비스로 전송하지 마세요.</p></section><section class="sec" id="s2"><h2>3. 금지 행위</h2><p>실제 지하철 안내방송으로 오인하게 하거나 혼란·기망을 목적으로 사용하는 행위, 타인의 화면에 무단으로 접속해 방해하는 행위, 불법·유해 문구 표시, 서비스 거부 공격, 관계 법령 위반을 금지합니다.</p></section><section class="sec" id="s3"><h2>4. 서비스의 변경·중단 및 책임의 한계</h2><p>서비스는 Cloudflare Pages와 공개 MQTT 중계 서버, 외부 CDN(jsDelivr)을 이용해 제공되며, 중계 서버 장애·정책 변경 등으로 연결이 끊기거나 기능이 중단될 수 있습니다.</p><p>운영자는 서비스의 가용성·정확성을 보장하지 않으며(AS IS), 서비스 이용으로 발생한 직접·간접 손해에 대해 책임을 지지 않습니다.</p></section><section class="sec" id="s4"><h2>5. 약관의 변경 및 문의</h2><p>운영자는 본 약관을 변경할 수 있으며, 변경된 약관은 서비스 화면에 게시함으로써 효력이 발생합니다.</p><p>문의: cloud@opencard.uk · GitHub opencard-memory/line4</p></section><footer><span>Seoul Metro Screen</span><a href="/">Seoul Metro Screen</a><a href="/terms.html">이용약관</a><a href="/privacy.html">개인정보처리방침</a></footer></main></body></html>
