@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seoulmetroscreen.opencard.uk/sitemap.xml
