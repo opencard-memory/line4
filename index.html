@@ -5,8 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OpenCard Metro — 4호선 LCD 안내방송 제어</title><!-- seo --><meta name="description" content="OpenCard Metro — 서울 지하철 4호선 LCD 안내방송 제어와 승객용 표시화면을 브라우저에서 재현하는 시뮬레이터입니다."><meta name="robots" content="index, follow"><link rel="canonical" href="https://seoulmetroscreen.opencard.uk/"><link rel="sitemap" type="application/xml" title="Sitemap" href="https://seoulmetroscreen.opencard.uk/sitemap.xml"><meta property="og:type" content="website"><meta property="og:site_name" content="OpenCard"><meta property="og:title" content="OpenCard Metro — 4호선 LCD 안내방송 제어"><meta property="og:description" content="OpenCard Metro — 서울 지하철 4호선 LCD 안내방송 제어와 승객용 표시화면을 브라우저에서 재현하는 시뮬레이터입니다."><meta property="og:url" content="https://seoulmetroscreen.opencard.uk/"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="OpenCard Metro — 4호선 LCD 안내방송 제어"><meta name="twitter:description" content="OpenCard Metro — 서울 지하철 4호선 LCD 안내방송 제어와 승객용 표시화면을 브라우저에서 재현하는 시뮬레이터입니다."><!-- /seo --><!-- /seo -->
   <link rel="stylesheet" href="css/style.css">
+<style id="oc-outage-style">
+/* OpenCard 긴급 공지: 함안 리전 일시 정전 (2026-12-26) */
+#oc-outage-notice{position:relative;z-index:55;box-sizing:border-box;flex:none;display:flex;align-items:flex-start;gap:10px;width:100%;max-width:100%;margin:0;padding:10px 14px;background:#FFF3D1;color:#5A3E00;border-bottom:1px solid #E4C377;font-family:inherit;font-size:13.5px;line-height:1.5;text-align:left;letter-spacing:0;text-transform:none;white-space:normal}
+#oc-outage-notice *{box-sizing:border-box}
+#oc-outage-notice .oc-out-ic{flex:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-top:1px;border-radius:50%;background:#5A3E00;color:#FFF3D1;font-size:12px;font-weight:800;line-height:1;font-family:system-ui,-apple-system,sans-serif}
+#oc-outage-notice .oc-out-tx{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+#oc-outage-notice .oc-out-x{flex:none;appearance:none;-webkit-appearance:none;border:0;background:transparent;color:inherit;font:inherit;font-size:20px;font-weight:400;line-height:1;width:32px;height:32px;margin:-5px -6px -5px 0;padding:0;cursor:pointer;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;opacity:.75}
+#oc-outage-notice .oc-out-x:hover,#oc-outage-notice .oc-out-x:focus-visible{opacity:1;background:rgba(90,62,0,.12)}
+#oc-outage-notice .oc-out-en{display:none}
+html[lang="en"] #oc-outage-notice .oc-out-ko{display:none}
+html[lang="en"] #oc-outage-notice .oc-out-en{display:inline}
+</style>
 </head>
 <body>
+<!-- OpenCard 긴급 공지: 함안 리전(kr-southeast) 일시 정전 (2026-12-26) -->
+<div id="oc-outage-notice" role="status" aria-live="polite"><span class="oc-out-ic" aria-hidden="true">!</span><span class="oc-out-tx">함안 리전(kr-southeast) 일시 정전으로 일부 서비스(Web Cloud 등)가 잠시 중단되었으며, 현재 전력 복구 후 순차 정상화 및 점검 중입니다.</span><button type="button" class="oc-out-x" aria-label="공지 닫기" title="닫기">&times;</button></div>
+<script>(function(){try{var el=document.getElementById('oc-outage-notice');if(!el)return;var KEY='oc-outage-20261226-closed',root=document.documentElement;function off(){if(el.parentNode)el.parentNode.removeChild(el);root.classList.remove('oc-out-on');root.style.removeProperty('--oc-out-h');}var closed=false;try{closed=sessionStorage.getItem(KEY)==='1';}catch(e){}if(closed){off();return;}function size(){var h=Math.round(el.getBoundingClientRect().height);root.style.setProperty('--oc-out-h',h+'px');root.classList.add('oc-out-on');}size();window.addEventListener('resize',size);if(window.ResizeObserver){try{new ResizeObserver(size).observe(el);}catch(e){}}var x=el.querySelector('.oc-out-x');if(x)x.addEventListener('click',function(){try{sessionStorage.setItem(KEY,'1');}catch(e){}off();});}catch(e){}})();</script>
+
 
   <main class="app">
     <header class="topbar">
